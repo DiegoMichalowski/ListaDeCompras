@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "552988136793",
+    "project_id": "tela-de-login-bb78e",
+    "storage_bucket": "tela-de-login-bb78e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552988136793:android:a45b7e72f1c1c516a86848",
+        "android_client_info": {
+          "package_name": "com.example.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHDxYyg8ikeVMHupxX7twKOlaCSbG0eR0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
